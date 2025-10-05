@@ -1,0 +1,38 @@
+# Python artefacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.eggs/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & experiments
+data/raw/
+data/processed/
+outputs/
+*.csv
+*.tsv
+*.jsonl
+*.h5
+*.npz
+*.ckpt
+*.pth
+*.pt
+
+# Logs & trackers
+logs/
+*.log
+runs/
+wandb/
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
